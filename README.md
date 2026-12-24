@@ -58,14 +58,6 @@ SQL · Power BI (DAX, Power Query) · Excel · Python · statistics · presentin
 
 [Data Analysis Roadmap, in Arabic](https://www.linkedin.com/feed/update/urn:li:activity:7420562935351197696/): a path for learning without paying for a course.
 
----
-
-<div dir="rtl">
-
-**بالعربي:** بدرّس تحليل بيانات، وفي كل جروب بتعلم من الناس بقدر ما بعلّمهم. الصور من بوستاتي على لينكد إن. لو إنت في صورة وحابب تتشال، كلمني وهشيلها.
-
-</div>
-
 *Photos are from my public LinkedIn posts. If you are in one and would like it removed, [email me](mailto:abdelrahmanelfarsi@gmail.com) and I will take it down.*
 
 **Abdelrahman Elfarsy** · [GitHub](https://github.com/Elfarsy) · [LinkedIn](https://www.linkedin.com/in/elfarsyy/)
